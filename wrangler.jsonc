@@ -1,0 +1,16 @@
+{
+  "name": "school-website",
+  "main": ".output/server/index.mjs",
+  "compatibility_date": "2025-05-05",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".output/public",
+    "binding": "ASSETS"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "RIYADA_KV",
+      "id": "0c333b05149943d380948b6ce98c15c6"
+    }
+  ]
+}

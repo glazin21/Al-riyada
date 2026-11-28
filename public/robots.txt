@@ -1,0 +1,14 @@
+User-agent: Googlebot
+Allow: /
+Disallow: /*/dev-portal
+Disallow: /*/portal-*
+
+User-agent: Bingbot
+Allow: /
+Disallow: /*/dev-portal
+Disallow: /*/portal-*
+
+User-agent: *
+Allow: /
+Disallow: /*/dev-portal
+Disallow: /*/portal-*
